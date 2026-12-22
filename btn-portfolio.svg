@@ -1,0 +1,5 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='220' height='52' viewBox='0 0 220 52'>
+<defs><clipPath id='c'><rect x='1' y='1' width='218' height='50' rx='10'/></clipPath><linearGradient id='s' x1='0' x2='1'><stop offset='0' stop-color='#fff' stop-opacity='0'/><stop offset='.5' stop-color='#fff' stop-opacity='.35'/><stop offset='1' stop-color='#fff' stop-opacity='0'/></linearGradient></defs>
+<rect x='1' y='1' width='218' height='50' rx='10' fill='#0f0f11' stroke='#DD3A2A' stroke-width='2'/>
+<g clip-path='url(#c)'><rect y='0' width='70' height='52' fill='url(#s)'><animate attributeName='x' values='-80;240;240' keyTimes='0;.45;1' dur='3s' repeatCount='indefinite'/></rect></g>
+<text x='110' y='33' text-anchor='middle' fill='#fff' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='17' font-weight='700'>View my portfolio →</text></svg>
