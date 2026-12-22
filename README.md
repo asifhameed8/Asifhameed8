@@ -1,6 +1,6 @@
 <a href="https://asifhameed8.github.io"><img src="banner.svg" alt="Asif Hameed: Full Stack .NET, AI and Automation. Top Rated Plus, 100% Job Success, 27,000+ hours" width="100%"></a>
 
-<p align="center"><a href="https://asifhameed8.github.io"><b>Portfolio</b></a> · <a href="https://www.upwork.com/freelancers/asifhameed"><b>Upwork</b></a> · <a href="https://www.linkedin.com/in/asifhameedpk"><b>LinkedIn</b></a></p>
+<p align="center"><a href="https://asifhameed8.github.io"><b>Portfolio</b></a> · <a href="https://www.upwork.com/freelancers/asifhameed"><b>Upwork</b></a></p>
 
 I build .NET products for founders and CTOs, connect the systems around them and put AI where people are still doing repetitive work. 18 years in, I still write the code myself.
 
